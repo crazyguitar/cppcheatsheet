@@ -20,5 +20,5 @@ myst-parser==5.2.0
 sphinx-copybutton==0.5.2
 sphinx_design==0.6.1
 sphinx-book-theme==1.2.0
-sphinx-sitemap==2.9.0
+sphinx-sitemap==2.9.1
 sphinxext-opengraph==0.13.0
